@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result Page</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+</head>
+<body>
+   
+    <%-include('include/_header')%>
+    <div class="text-center center-div" id="result">
+        <div class="container w-100 border py-80">
+            <div class="title pb-5">
+             
+             <br>
+                 <table style="width: 90%">
+      
+                   <tr class="row1">
+                   <th style="font-size: 1.5em; color:rgb(255, 255, 255)">Roll</th>
+                    <td style="font-size:1.5em; color:rgb(255, 255, 255)"><b><%= roll %></b></td>
+          
+        </tr>
+        <tr>
+            <th style="font-size: 1.5em; color:rgb(255, 255, 255)">Name</th>
+          <td style="font-size: 1.5em; color:rgb(255, 255, 255)"><b><%=name%></b></td>
+        </tr>
+        <tr>
+            <th style="font-size: 1.5em; color:rgb(255, 255, 255)">Date of Birth</th>
+          <td style="font-size: 1.5em; color:rgb(255, 255, 255)"><b><%= date%></b></td>
+        </tr>
+        <tr>
+            <th style="font-size: 1.5em; color:rgb(255, 255, 255)">Your Marks</th>
+          <td style="font-size: 1.5em; color:rgb(255, 255, 255)"><b><%= score%></b></td>
+        </tr>
+    </table>
+    <br>
+    </div>
+    </div>
+    </div>
+</body>
+</html>

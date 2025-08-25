@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%=title%></title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+</head>
+<div class="second">   
+<body>
+    <div class="text-center center-div" id="login">
+        <div class="container w-25 border py-5">
+            <div class="title pb-5">
+                <h2 class="font-weight-bold">Login System for Student</h2>
+                <span>Login for the existing user</span>
+            </div>
+            <form action="/login-student" method="POST" class="pt-3">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Enter your roll number" name="roll">
+                    <small class="form-text text-muted text-left">Registered Roll Number</small>
+                </div>
+                <div class="form-group">
+                    <input type="text" class="form-control" name="date" placeholder="DD-MM-YYYY">
+                    <small class="form-text text-muted text-left">Your registered date of birth</small>
+                </div>
+                <button type="submit" class="btn btn-success btn-lg rounded-pill">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</div>
+</html>

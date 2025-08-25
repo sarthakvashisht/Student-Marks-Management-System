@@ -1,0 +1,54 @@
+<!--include header-->
+<%-include('include/_header')%>
+<!--/include header-->
+<main id="site-main">
+    <div class="container">
+        <div class="box-nav d-flex justify-between">
+           <div class="filter">
+            <a href="/student"><i class="fa fa-chevron-circle-left" aria-hidden="true"></i>
+                All Students</a>
+           </div>
+        </div>
+        <div class="form-title text-center">
+            <h2 class="text-dark">Update Student</h2>
+            <span class="text-light">Use the below form to update the student information</span>
+        </div>
+        <!--form handling-->
+        <form action="/student" method="POST" id="update_user">
+            <div class="new_user">
+                <div class="form-group">
+                    <label for="roll" class="text-dark">Roll</label>
+                    <input type="hidden" name="id" value="<%=student._id%>">
+                    <input type="text" name="roll" value="<%=student.roll%>" required placeholder="Enter the Roll Number">
+                    
+                </div>
+                <div class="form-group">
+                    <label for="name" class="text-dark">Name</label>
+                    
+                    <input type="text" name="name" value="<%=student.name%>" required placeholder="Enter the name of student">
+        
+                </div>
+                <div class="form-group">
+                    <label for="date" class="text-dark">Date Of Birth</label>
+                    
+                    <input type="text" name="date" value="<%=student.date%>" required placeholder="Enter the Date of birth">
+                    
+                </div>
+                <div class="form-group">
+                    <label for="score" class="text-dark">Score</label>
+                
+                    <input type="text" name="score" value="<%=student.score%>" required placeholder="Enter the score">
+                    
+                </div>
+                
+            </div>
+            <div class="form-group">
+                <button type="submit" class="btn text-dark update">Submit</button>
+            </div>
+           </form>
+    </div>
+</main>
+
+<!--include footer-->
+<%-include('include/_footer')%>
+<!--/include footer-->

@@ -1,0 +1,265 @@
+
+  @import url('https://fonts.googleapis.com/css2?family=Barlow&family=PT+Sans:ital@1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+  :root{
+    --dark: #4117cd00;
+    --light: #9facb9;
+    --border-btn: #454545;
+
+
+  }
+/*bg image*/
+  body{
+    font-family: 'Poppins', sans-serif;
+    background-image: url('img/book.jpg');
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+
+  }
+ /*login */
+  .center-div{
+    padding-top:10%;
+    color: #12130a;
+  
+  }
+  .btn.btn-success{
+    padding: .4em 2em
+  }
+
+  /*Teacher and student button*/
+  .btn.btn-primary.btn-lg{
+    padding: .4em 2em;
+    background-color: #f38b47;
+  }
+  .btn.btn-secondary.btn-lg{
+    padding: .4em 2em;
+    background-color: rgb(7, 168, 122);
+  }
+
+  /* Logout button*/
+  .button-design{
+    padding: .4em 2em;
+    background-color: #fabb19;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #746c58;
+  }
+  form{
+    padding: 0 3em;
+    
+  }
+  #login .title>span{
+    font-size: .9em;
+  }
+
+  *{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+   
+  }
+  a{
+    text-decoration: wavy;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+
+  }
+  .container{
+    max-width: 1000px;
+    margin: auto;
+  }
+  .nav-brand{
+    font-size: 1.7em;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  }
+  .d-flex{
+    display:flex;
+    flex-wrap: wrap;
+  }
+  .justify-between{
+    justify-content: space-between;
+  }
+  .text-center{
+    text-align:center;
+
+  }
+  .border-shadow{
+    border: 1px solid var(--border-btn);
+    box-shadow: 1px 3px 10px #cdd6dc;
+  }
+  .inline{
+    display:inline-block;
+  }
+  .text-light{
+    color:var(--light)
+  }
+  .container.w-25.border.py-5{
+    background-color: #f2f279;
+  }
+  .container.w-100.border.py-70{
+    background-image: url('img/loginnew1.jpg');
+    background-size: 100%;
+    padding-top: 10em;
+    padding-bottom: 19em;
+    opacity: 0.8;
+   
+  }
+  .nav-brand.text-light{
+    padding-left: 13em;
+    align-content: center;
+
+  }
+  .container.w-100.border.py-80{
+    background-image: url('img/resultnew.webp');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    padding-top: 10em;
+    padding-bottom: 22em;
+    padding-left: 12em;
+    padding-right: 4em;
+  }
+ 
+  .text-dark{
+    text-shadow: #4117cd00;
+    font-weight: bolder;
+  }
+  /*image colour*/
+  .text-gradient{
+    background: linear-gradient(to right, #53ad05,#ca9d33);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .text-gradient:hover{
+    background: #3f92f1;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /*header*/
+  #header nav{
+    background-color: #cabc22;
+    padding: 1em 0;
+    width:100%;
+    opacity: 0.8;
+  }
+  #site-main{
+    margin-top: 5em;
+    font-family: 'Barlow', sans-serif;
+    font-weight: bold;
+
+
+  }
+  #site-main .container .box-nav >a
+  {
+    font-size: 1em;
+    padding: .5em 1em;
+  }
+  #site-main .container form{
+    margin: 2em 0;
+  }
+
+  /*table*/
+  table{
+    border-spacing: 1px;
+    width: 130%;
+  }
+  .table td , .table th{
+    padding:1em;
+    vertical-align: top;
+    text-align: center;
+    
+  }
+
+  .table td >a.btn{
+    padding: .3em 1em;
+    font-size: 1.6em;
+    margin: 0.2em;
+  }
+  .table tr:hover{
+    background-color:#fff200;
+  }
+  .table tr:hover td>a{
+    box-shadow: none;
+  }
+  .table .thead-dark tr{
+    color:rgb(0, 0, 0);
+    background-color: #d6d01d;
+    
+  }
+  
+  @media only screen and(max-width:1024px){
+    table,thead,tbody,th,td,tr{
+        display: block;
+    }
+    thead tr{
+        position:absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    tr{
+        border:1px solid var(--border);
+    }
+    td{
+        border:none;
+        position:relative;
+
+    }
+  }
+/*add student and update student template*/
+.form-title{
+    margin-top: 2em;
+    color: #000000;
+    font-size: 1.8em;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.form-title>h2{
+    padding: .5em 0;
+}
+.new_user{
+    max-width:700;
+    margin:auto;
+}
+#update_user .form-group,
+#add_user .form-group{
+    margin: .4em 0;
+}
+#update_user .form-group input[type="text"],
+#add_user .form-group input[type="text"]
+    {
+    width:100%;
+    padding: .6em 1em;
+    margin: .5em 0;
+    font-family: 'Barlow', sans-serif;
+    font-weight: bold;
+    font-size: 1em;
+    
+
+}
+#update_user .form-group .btn,
+#add_user .form-group .btn{
+    width:100%;
+    padding: .9em 1em;
+    background-color: #71e110;
+    border:none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    color: aliceblue;
+    border-radius: .2em;
+    margin: .5em 0;
+}
+#update_user .form-group .btn:hover ,
+#add_user .form-group .btn:hover{
+    background-color: #4b025b;
+
+}
+.logout-button{
+  padding-left: 90%;
+  
+
+}
